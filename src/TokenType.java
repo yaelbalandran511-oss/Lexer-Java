@@ -1,0 +1,17 @@
+public enum TokenType {
+    // Palabras reservadas
+    IF, ELSE, WHILE, FOR, RETURN, INT, FLOAT,
+
+    // Identificadores y literales
+    IDENTIFIER, INT_LITERAL, FLOAT_LITERAL, STRING_LITERAL, BOOLEAN_LITERAL,
+
+    // Operadores
+    PLUS, MINUS, MULTIPLY, DIVIDE, ASSIGN, EQUALS, NOT_EQUALS,
+    LESS_THAN, GREATER_THAN, LESS_EQUAL, GREATER_EQUAL,
+
+    // Delimitadores
+    SEMICOLON, COMMA, LPAREN, RPAREN, LBRACE, RBRACE, LBRACKET, RBRACKET,
+
+    // Otros
+    UNKNOWN, EOF
+}

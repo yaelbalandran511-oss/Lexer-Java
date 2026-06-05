@@ -1,0 +1,5 @@
+int x = 10 + 5;
+float pi = 3.14;
+if (x == 15) {
+    return true;
+}
