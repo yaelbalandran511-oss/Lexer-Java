@@ -1,2 +1,2 @@
 # Lexer-Java
-Analizador léxico para la clase Do
+Analizador léxico para la clase Compiladores
